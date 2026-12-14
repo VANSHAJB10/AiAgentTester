@@ -59,3 +59,10 @@ pipeline:
                             llm_connector: account.harnessAnthropic
                             mcp_connectors:
                               - account.mcpConnector001
+              - step:
+                  type: Agent
+                  name: Agent_2
+                  identifier: Agent_2
+                  spec:
+                    agentName: ca_custom_ci_intelligence_enablement
+                    agentSettings: {}
